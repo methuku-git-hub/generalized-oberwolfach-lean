@@ -7,6 +7,8 @@ Kang, Abhishek Methuku and Pablo Oviedo. The formal target is
 `Oberwolfach.mainTheoremProof`. The project formalizes this theorem and supporting
 material.
 
+[Paper page and abstract](https://methuku-git-hub.github.io/papers/generalized-oberwolfach/) · [Paper (PDF)](https://methuku-git-hub.github.io/papers/generalized-oberwolfach/generalized-oberwolfach.pdf) · [PALOMAR-2026-11-18-000003 v1](https://palomar-registry.org/entry?id=PALOMAR-2026-11-18-000003&version=1)
+
 ## The mathematical statement
 
 For each integer $r \ge 3$, let $\delta_{C_r}$ be the ordinary
